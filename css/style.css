@@ -20,7 +20,7 @@ header{
  color: rgb(245, 229, 4);
 }
 
-.nav-btnactive {
+.nav-btn.active {
     background-color: transparent;
     border: none;
     color: white;
@@ -29,6 +29,6 @@ header{
     margin-left: 1rem;
 }
 
-.nav-btnactive:hover {
+.nav-btn.active:hover {
  color: rgb(245, 229, 4);
 }
