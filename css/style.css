@@ -1,5 +1,5 @@
 header{
-    background-color: #d27171;
+    background-color: #e80e0e;
     color: rgb(255, 255, 255);
     padding: 1rem;
     display: flex;
@@ -20,7 +20,7 @@ header{
  color: rgb(245, 229, 4);
 }
 
-.nav-btn.active {
+.nav-btnactive {
     background-color: transparent;
     border: none;
     color: white;
@@ -29,6 +29,6 @@ header{
     margin-left: 1rem;
 }
 
-.nav-btn.active:hover {
+.nav-btnactive:hover {
  color: rgb(245, 229, 4);
 }
