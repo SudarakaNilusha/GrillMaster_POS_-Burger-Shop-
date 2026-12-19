@@ -32,3 +32,8 @@ header{
 .nav-btnactive:hover {
  color: rgb(245, 229, 4);
 }
+
+body{
+    background-color: #fbeedc;
+}
+
