@@ -46,4 +46,10 @@ body{
     cursor: pointer;
 }
 
-.btn-
+.btn-ProductnameSearch {
+    background-color: #d27171;
+    color: rgb(179, 10, 10);
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
