@@ -42,14 +42,28 @@ body{
     background-color: #d27171;
     color: rgb(179, 10, 10);
     border: none;
+    margin: 2rem;
     padding: 0.5rem 1rem;
     cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    position: relative;
 }
 
-.btn-ProductnameSearch {
-    background-color: #d27171;
-    color: rgb(179, 10, 10);
+.btn-cancel {
+     background-color: #c5bcbc;
+    color: rgb(0, 0, 0);
     border: none;
+    margin: 2rem;
     padding: 0.5rem 1rem;
     cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 10rem;
+    top: -4rem;
+}
+
+.AddnewProducts{
+     font-family: "Poppins", sans-serif;
 }
