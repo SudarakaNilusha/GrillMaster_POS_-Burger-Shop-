@@ -40,7 +40,7 @@ body{
 
 .btn-addproduct {
     background-color: #d27171;
-    color: rgb(179, 10, 10);
+    color: rgb(0, 0, 0);
     border: none;
     margin: 2rem;
     padding: 0.5rem 1rem;
@@ -66,4 +66,26 @@ body{
 
 .AddnewProducts{
      font-family: "Poppins", sans-serif;
+}
+
+.Product-form-control{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+    position: relative;
+    left: 60rem;
+}
+
+.btn-ProductnameSearch{
+    background-color: #d27171;
+    color: rgb(0, 0, 0);
+    border: none;
+    margin: 2rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 70rem;
+    top: -3.6rem;
 }
