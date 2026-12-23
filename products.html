@@ -20,14 +20,16 @@
     </nav>
 </header>
   
-    <h1 class="AddnewProducts">Add new Products</h1>
+<h1 class="Products">Products</h1>
+<hr>
+    <h3 class="AddnewProducts">Add new Products</h3>
 
     <input type="text" class="form-control" placeholder="Product Name" id="txtproductName">
     <input type="text" class="form-control" placeholder="Category" id="txtproductCategory">
     <input type="number" class="form-control" placeholder="Price" id="txtproductPrice">
     <input type="text" class="form-control" placeholder="Description" id="txtproductDescription">
 
-     <hr>
+     
 
     <input type="button" class="btn-addproduct" value="Add Product" onclick="addProductsOnAction()">
     <input type="button" class="btn-cancel" value="Cancel" onclick="cancelProductsOnAction()">
@@ -39,14 +41,14 @@
 
     <table border="1" id="TblProducts">
         <thead>
-            <tr>
+            <tr class="TblProductsHeader">
                 <th>Product Name</th>
                 <th>Category</th>
                 <th>Price</th>
                 <th>Description</th>
             </tr>
 
-            <tr>
+            <tr class="TblProductsRow">
                 <td>Burgger</td>
                 <td>Fast Food</td>
                 <td>5.99</td>

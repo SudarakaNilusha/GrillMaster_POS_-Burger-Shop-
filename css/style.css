@@ -1,5 +1,5 @@
 header{
-    background-color: #f70909;
+    background-color: hsl(0, 52%, 63%);
     color: rgb(255, 255, 255);
     padding: 1rem;
     display: flex;
@@ -39,7 +39,7 @@ body{
 }
 
 .btn-addproduct {
-    background-color: #d27171;
+    background-color: hsl(0, 52%, 63%);
     color: rgb(0, 0, 0);
     border: none;
     margin: 2rem;
@@ -65,7 +65,15 @@ body{
 }
 
 .AddnewProducts{
-     font-family: "Poppins", sans-serif;
+     font-family: "roboto", sans-serif;
+}
+
+.Products{
+    font-family: "roboto", sans-serif;
+    position: relative;
+    bottom: 20rem;
+    left: 2.5rem;
+    top: 0.5rem;
 }
 
 .Product-form-control{
@@ -93,9 +101,19 @@ body{
 /* Add more styles */
 
 #TblProducts{
-    font-family: "Poppins", sans-serif;
-    border-collapse: collapse;
-    width: 100%;
-    margin-top: 2rem;
+   width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
 }
 
+#tblProducts th, #tblProducts td{
+      background: #d27171;
+  color: white;
+  text-align: left;
+  padding: 14px;
+  font-weight: 600;
+}
+
+tbody tr:hover {
+  background: #bc4c38;       
+}
