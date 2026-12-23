@@ -22,3 +22,5 @@ console.log(localStorage.getItem("productList"));
 
 }
 
+
+

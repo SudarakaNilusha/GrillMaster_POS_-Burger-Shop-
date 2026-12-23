@@ -37,6 +37,31 @@
     <input type="text" class="Product-form-control" placeholder="Search By Name" id="txtProductname">
     <input type="button" class="btn-ProductnameSearch" value="Search" onclick="searchProductsOnAction()">
 
+    <table border="1" id="TblProducts">
+        <thead>
+            <tr>
+                <th>Product Name</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Description</th>
+            </tr>
+
+            <tr>
+                <td>Burgger</td>
+                <td>Fast Food</td>
+                <td>5.99</td>
+                <td>Delicious beef burger</td>
+            </tr>
+
+            <tr>
+                <td colspan="4" style="text-align: center;">No products found</td>
+            </tr>
+
+        </thead>
+        <tbody id="TblProductsBody">
+        </tbody>
+    </table>
+
     <script src="JS/products.js"></script>
 
 </body>

@@ -89,3 +89,13 @@ body{
     left: 70rem;
     top: -3.6rem;
 }
+
+/* Add more styles */
+
+#TblProducts{
+    font-family: "Poppins", sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 2rem;
+}
+
