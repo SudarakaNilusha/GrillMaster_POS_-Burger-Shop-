@@ -9,7 +9,7 @@
 <body>
     <header>
     <div class="logo">
-        <img src="images/logo.png" alt="GrillMaster Logo">
+        <!-<img src="images/logo.png" alt="GrillMaster Logo">
         <h1>GrillMaster POS</h1>
     </div>
     <nav>
@@ -22,18 +22,22 @@
   
     <h1 class="AddnewProducts">Add new Products</h1>
 
-    <input type="text" class="form-control" placeholder="Product Name" id="txtName">
-    <input type="text" class="form-control" placeholder="Category" id="txtCategory">
-    <input type="number" class="form-control" placeholder="Price" id="txtPrice">
-    <input type="text" class="form-control" placeholder="Description" id="txtDescription">
+    <input type="text" class="form-control" placeholder="Product Name" id="txtproductName">
+    <input type="text" class="form-control" placeholder="Category" id="txtproductCategory">
+    <input type="number" class="form-control" placeholder="Price" id="txtproductPrice">
+    <input type="text" class="form-control" placeholder="Description" id="txtproductDescription">
 
-    <button class="btn-addproduct">Add Product</button>
-    <button class="btn-cancel">Cancel</button>
+     <hr>
+
+    <input type="button" class="btn-addproduct" value="Add Product" onclick="addProductsOnAction()">
+    <input type="button" class="btn-cancel" value="Cancel" onclick="cancelProductsOnAction()">
+
+     <hr>
 
     <input type="text" class="Product-form-control" placeholder="Search By Name" id="txtProductname">
     <input type="button" class="btn-ProductnameSearch" value="Search" onclick="searchProductsOnAction()">
 
-     
+    <script src="JS/products.js"></script>
 
 </body>
 </html>
