@@ -25,12 +25,12 @@
 <div id="box1">
 
     <h3 class="AddnewProducts">Add new Products</h3>
-
+<div class = "search-box-1">
     <input type="text" class="form-control" placeholder="Product Name" id="txtproductName">
     <input type="text" class="form-control" placeholder="Category" id="txtproductCategory">
     <input type="number" class="form-control" placeholder="Price" id="txtproductPrice">
     <input type="text" class="form-control" placeholder="Description" id="txtproductDescription">
-
+</div>
      
 
     <input type="button" class="btn-addproduct" value="Add Product" onclick="addProductsOnAction()">
@@ -41,26 +41,9 @@
     <input type="text" class="Product-form-control" placeholder="Search By Name" id="txtProductname">
     <input type="button" class="btn-ProductnameSearch" value="Search" onclick="searchProductsOnAction()">
 
-    <table border="1" width="100%" id="tblproduct">
-     <tr>
-        <th>#</th>
-        <th>Image</th>
-        <th>Name</th>
-        <th>Catagory</th>
-        <th>Price</th>
-        <th>Action</th> 
-     </tr>
+    <table border="1" id="tblCustomer" width="100%">
      
-     <tr>
-    <td>rice</td>
-    <td>coffe</td>
-    <td>ice cream</td>
-    <td>kottu</td>
-    </tr>
-
-<tbody id="tbody"></tbody>
-
-  </table>
+    </table>
 
     <script src="JS/products.js"></script>
 

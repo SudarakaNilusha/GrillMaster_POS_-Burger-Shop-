@@ -20,7 +20,26 @@ localStorage.setItem("productList", JSON.stringify(productList));
 
 console.log(localStorage.getItem("productList"));
 
+let tblCustomer = document.getElementById("tblCustomer");
+
+let body = "";
+
+for (let i = 0; i < productList.length; i++){
+body += `
+<tr>
+    <td>${productList[i]. name}</td>
+    <td>${productList[i]. category}</td>
+    <td>${productList[i]. price}</td>
+    <td>${productList[i]. description}</td>
+</tr>
+`
 }
+tblCustomer.innerHTML = body;
+}
+
+
+
+
 
 
 
