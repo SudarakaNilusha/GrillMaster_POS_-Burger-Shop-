@@ -12,7 +12,7 @@ let product = {
     category: productCategory,
     price: productPrice,
     description: productDescription
-}
+};
 
 productList.push(product);
 
@@ -31,6 +31,10 @@ body += `
     <td>${productList[i]. category}</td>
     <td>${productList[i]. price}</td>
     <td>${productList[i]. description}</td>
+    <td>
+     <button class="edit-btn" onclick="editCustomer()">Edit</button>
+     <button class="delete-btn" onclick="deleteCustomer()">Delete</button>
+    </td>
 </tr>
 `
 }
