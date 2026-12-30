@@ -65,6 +65,20 @@ body{
     top: -4rem;
     border-radius: 4px;
 }
+.btn-PnameSearch-OnAction{
+       background-color: #c5bcbc;
+    color: #1a1a1a;
+    border: none;
+    margin: 2rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 16rem;
+    top: -8rem;
+    border-radius: 4px;
+}
 
 .AddnewProducts{
      font-family: "roboto", sans-serif;
@@ -88,7 +102,7 @@ body{
     left: 55rem;
 }
 
-.btn-ProductnameSearch{
+.btnPnameSearchOnAction{
     background-color: #d27171;
     color: #f2f2f2;
     border: none;

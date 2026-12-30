@@ -2,16 +2,11 @@ let productList = [];
 
 function addProductsOnAction() {
 
-let productName = document.getElementById("txtproductName").value;
-let productCategory = document.getElementById("txtproductCategory").value;
-let productPrice = document.getElementById("txtproductPrice").value;
-let productDescription = document.getElementById("txtproductDescription").value;
-
 let product = {
-    name: productName,
-    category: productCategory,
-    price: productPrice,
-    description: productDescription
+    name: document.getElementById("txtproductName").value,
+    category: document.getElementById("txtproductCategory").value,
+    price: document.getElementById("txtproductPrice").value,
+    description: document.getElementById("txtproductDescription").value
 };
 
 productList.push(product);
@@ -41,7 +36,19 @@ body += `
 tblCustomer.innerHTML = body;
 }
 
+function searchProductsOnAction() {
+let name = document.getElementById("txtproductName").value;
 
+let product = productList.find(product => product.name === name);
+
+if(product){
+    document.getElementById("txtproductCategory").value = product.category;
+    document.getElementById("txtproductPrice").value = product.price;
+    document.getElementById("txtproductDescription").value = product.description;
+}else{
+    alert("not found!");
+}
+}
 
 
 
