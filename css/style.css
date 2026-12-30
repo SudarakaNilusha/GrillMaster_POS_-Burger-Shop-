@@ -177,15 +177,19 @@ th {
 /* Table data cells  */
 td {
   color:rgb(255, 255, 255)3;
-  background-color: hsl(0, 47%, 76%);
-  padding: 12px 16px;
-  border-top: 1px solid #e8dfdf;
+  background-color: #fbeedc;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  padding-inline: 2.5rem;
+  margin-top: 1rem;
   vertical-align: middle;
+  text-align: center;
 }
 
 .edit-btn,
 .delete-btn {
-  padding: 8px 14px;
+  padding: 8px 16px;
+  margin-inline-end: 6px;
   border: none;
   border-radius: 2rem;
   color: white;
