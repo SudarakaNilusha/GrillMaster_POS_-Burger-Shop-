@@ -31,7 +31,7 @@ body += `
     <td>${productList[i]. price}</td>
     <td>${productList[i]. description}</td>
     <td>
-     <input type="button" class="btn-edite" value="edite" onclick="editeProductsOnAction()">
+     <input type="button" class="btn-edite" value="Update" onclick="editeProductsOnAction()">
      <input type="button" class="btn-delete" value="Delete" onclick="deleteProductsOnAction()">
     </td>
 </tr>
