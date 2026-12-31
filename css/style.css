@@ -201,8 +201,8 @@ td {
   text-align: center;
 }
 
-.edit-btn,
-.delete-btn {
+.btn-update,
+.btn-delete {
   padding: 8px 16px;
   border: none;
   border-radius: 2rem;
@@ -212,7 +212,7 @@ td {
 }
 
 /* Action Button In Table */
-.edit-btn   { background: #3498db; }
-.delete-btn { background: #e74c3c;   margin-left: 4rem;}
-.edit-btn:hover   { background: #2a7fb8; }
-.delete-btn:hover { background: #c0392b; }
+.btn-update   { background: #3498db; }
+.btn-delete { background: #e74c3c;   margin-left: 4rem;}
+.btn-update:hover   { background: #2a7fb8; }
+.btn-delete:hover { background: #c0392b; }

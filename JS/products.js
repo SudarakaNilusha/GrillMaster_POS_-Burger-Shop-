@@ -31,7 +31,7 @@ body += `
     <td>${productList[i]. price}</td>
     <td>${productList[i]. description}</td>
     <td>
-     <input type="button" class="btn-edite" value="Update" onclick="editeProductsOnAction()">
+     <input type="button" class="btn-update" value="Update" onclick="editeProductsOnAction()">
      <input type="button" class="btn-delete" value="Delete" onclick="deleteProductsOnAction()">
     </td>
 </tr>
@@ -76,13 +76,10 @@ function deleteProductsOnAction(){
 
     let Index = productList.findIndex(product => product.name === name);
 
-if (Index !== -1) {
 productList.splice(Index, 1);
 localStorage.setItem("productList", JSON.stringify(productList));
 loadtblOnAction();
-}else{
-    alert("NP!");
-}
+
 }
 
 
