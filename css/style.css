@@ -51,11 +51,11 @@ body{
     border-radius: 4px;
 }
 
-.btn-cancel {
-     background-color: #c5bcbc;
-    color: #1a1a1a;
+.btn-PnameSearch-OnAction{
+    background-color: #d27171;
+    color: #ffffff;
     border: none;
-    margin: 2rem;
+    margin-left: 1rem;
     padding: 0.5rem 1rem;
     cursor: pointer;
     display: flex;
@@ -63,20 +63,6 @@ body{
     position: relative;
     left: 10rem;
     top: -4rem;
-    border-radius: 4px;
-}
-.btn-PnameSearch-OnAction{
-       background-color: #c5bcbc;
-    color: #1a1a1a;
-    border: none;
-    margin: 2rem;
-    padding: 0.5rem 1rem;
-    cursor: pointer;
-    display: flex;
-    flex-direction: column;
-    position: relative;
-    left: 16rem;
-    top: -8rem;
     border-radius: 4px;
 }
 
