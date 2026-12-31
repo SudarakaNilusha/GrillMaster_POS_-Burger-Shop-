@@ -79,7 +79,6 @@ function deleteProductsOnAction(){
 productList.splice(Index, 1);
 localStorage.setItem("productList", JSON.stringify(productList));
 loadtblOnAction();
-
 }
 
 
