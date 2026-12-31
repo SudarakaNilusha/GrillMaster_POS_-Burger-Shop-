@@ -14,12 +14,16 @@ productList.push(product);
 localStorage.setItem("productList", JSON.stringify(productList));
 
 console.log(localStorage.getItem("productList"));
+ 
+loadtblOnAction()
+}
 
-let tblCustomer = document.getElementById("tblCustomer");
+function loadtblOnAction(){
+    let tblCustomer = document.getElementById("tblCustomer");
 
-let body = "";
-
-for (let i = 0; i < productList.length; i++){
+    let body = "";
+    
+    for (let i = 0; i < productList.length; i++){
 body += `
 <tr>
     <td>${productList[i]. name}</td>
@@ -27,8 +31,8 @@ body += `
     <td>${productList[i]. price}</td>
     <td>${productList[i]. description}</td>
     <td>
-     <button class="edit-btn" onclick="editCustomer()">Edit</button>
-     <button class="delete-btn" onclick="deleteCustomer()">Delete</button>
+     <input type="button" class="btn-edite" value="edite" onclick="editeProductsOnAction()">
+     <input type="button" class="btn-delete" value="Delete" onclick="deleteProductsOnAction()">
     </td>
 </tr>
 `
@@ -49,6 +53,38 @@ if(product){
     alert("not found!");
 }
 }
+
+function editeProductsOnAction(){
+    let name = document.getElementById("txtproductName").value;
+
+    let product = productList.find(product => product.name === name);
+
+    if(product){
+       product.category =  document.getElementById("txtproductCategory").value;
+       product.price = document.getElementById("txtproductPrice").value;
+       product.description =     document.getElementById("txtproductDescription").value;
+
+localStorage.setItem("productList", JSON.stringify(productList));
+loadtblOnAction()
+    }else{
+        alert ("Product not found!");
+    }
+}
+
+function deleteProductsOnAction(){
+    let name = document.getElementById("txtproductName").value;
+
+    let Index = productList.findIndex(product => product.name === name);
+
+if (Index !== -1) {
+productList.splice(Index, 1);
+localStorage.setItem("productList", JSON.stringify(productList));
+loadtblOnAction();
+}else{
+    alert("NP!");
+}
+}
+
 
 
 
