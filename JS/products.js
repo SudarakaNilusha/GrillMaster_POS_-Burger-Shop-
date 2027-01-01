@@ -3,6 +3,7 @@ let productList = [];
 function addProductsOnAction() {
 
 let product = {
+    id : document.getElementById("txtproductid").value,
     name: document.getElementById("txtproductName").value,
     category: document.getElementById("txtproductCategory").value,
     price: document.getElementById("txtproductPrice").value,
@@ -26,14 +27,11 @@ function loadtblOnAction(){
     for (let i = 0; i < productList.length; i++){
 body += `
 <tr>
+    <td>${productList[i]. id}</td>
     <td>${productList[i]. name}</td>
     <td>${productList[i]. category}</td>
     <td>${productList[i]. price}</td>
     <td>${productList[i]. description}</td>
-    <td>
-     <input type="button" class="btn-update" value="Update" onclick="editeProductsOnAction()">
-     <input type="button" class="btn-delete" value="Delete" onclick="deleteProductsOnAction()">
-    </td>
 </tr>
 `
 }
