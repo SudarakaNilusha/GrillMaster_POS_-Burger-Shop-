@@ -44,17 +44,18 @@ tblCustomer.innerHTML = body;
 
 // Search Button
 
-function searchProductsOnAction() {
-let name = document.getElementById("txtproductName").value;
+function searchProductsOnAction(){ 
+let id = document.getElementById("txtproductid").value;
 
-let product = productList.find(product => product.name === name);
+let product = productList.find(product => product.id === id);
 
 if(product){
+    document.getElementById("txtproductName").value = product.name;
     document.getElementById("txtproductCategory").value = product.category;
     document.getElementById("txtproductPrice").value = product.price;
     document.getElementById("txtproductDescription").value = product.description;
 }else{
-    alert("not found!");
+    alert("Product not found!");
 }
 }
 
