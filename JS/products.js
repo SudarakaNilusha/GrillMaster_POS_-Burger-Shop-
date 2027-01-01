@@ -1,5 +1,7 @@
 let productList = [];
 
+// Add Products Button
+
 function addProductsOnAction() {
 
 let product = {
@@ -18,6 +20,8 @@ console.log(localStorage.getItem("productList"));
  
 loadtblOnAction()
 }
+
+// Load Table Button
 
 function loadtblOnAction(){
     let tblCustomer = document.getElementById("tblCustomer");
@@ -38,6 +42,8 @@ body += `
 tblCustomer.innerHTML = body;
 }
 
+// Search Button
+
 function searchProductsOnAction() {
 let name = document.getElementById("txtproductName").value;
 
@@ -51,6 +57,8 @@ if(product){
     alert("not found!");
 }
 }
+
+// Update Button
 
 function editeProductsOnAction(){
     let name = document.getElementById("txtproductName").value;
@@ -68,6 +76,8 @@ loadtblOnAction()
         alert ("Product not found!");
     }
 }
+
+// Delete Button
 
 function deleteProductsOnAction(){
     let name = document.getElementById("txtproductName").value;
